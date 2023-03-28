@@ -10,7 +10,7 @@ First, we have to take out the esc
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/Key3.jpg)
 
-* For the key, You can DIY it or 3D print it:
+## For the key, You can DIY it or 3D print it:
 
 ### DIY It:
 
