@@ -20,7 +20,7 @@ Every other scooter:
 * The cover: https://www.ebay.com/itm/115691061736?mkcid=16&mkevt=1&mkrid=711-127632-2357-0&ssspo=94VKjbYpQsq&sssrc=2349624&ssuid=4zuqz7mwr3a&var=&widget_ver=artemis&media=COPY
 
 
-And That's It, Onto The 1st part!
+And That's It, Onto The [1st part](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/wiki/2:-First-Part:-Flashing-The-ESC)!
 
 
 
