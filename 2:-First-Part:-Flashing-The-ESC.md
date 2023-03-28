@@ -83,3 +83,9 @@ And for power, you wouldn't need to solder anything, just:
 We're onto the fun part
 
 First You'll need to download the [STM32 ST-Link Utility](https://www.st.com/en/development-tools/stsw-link004.html) on your PC
+
+Then download the [esc126_fulldump](https://files.scooterhacking.org/firmware/max/DRV/esc126_fulldump.bin) from scooterhacking
+
+After thats done, run the utility and connect your ST-Link
+
+Press target->connect on the top menu
