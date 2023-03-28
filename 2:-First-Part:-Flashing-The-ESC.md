@@ -12,13 +12,14 @@ First, we have to take out the esc
 
 * For the key, You can DIY it or 3D print it:
 
-DIY It:
+### DIY It:
 
 Make yourself something like this from 3mm thick metal, the 50 mm bits can be longer if you want.
+
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/Key4.jpg)
 
 
-3D Print
+### 3D Print
 
 Just 3d print one of these links
 
