@@ -36,6 +36,12 @@ After making sure you see the BMS, disconnect the BMS wires and connect the pins
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/connectionsToTheBMS.jpg)
 
+After that, now we have to flash it
+
+### Flashing it
+
+
+
 
 
 
