@@ -100,4 +100,6 @@ Click on "Open File" or the button that looks like a floppy disk
 
 Open the [esc126_fulldump](https://files.scooterhacking.org/firmware/max/DRV/esc126_fulldump.bin) u downloaded
 
-After that, press CTRL+P or Target->Verify&Program and then click Start
+After that, press CTRL+P or Target->Program & Verify and then click Start
+
+And that's it!
