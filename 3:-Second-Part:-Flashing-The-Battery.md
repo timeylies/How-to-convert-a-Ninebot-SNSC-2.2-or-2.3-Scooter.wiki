@@ -40,6 +40,50 @@ After that, now we have to flash it
 
 ### Flashing it
 
+On Your PC, Download and run [STVP](https://www.st.com/en/development-tools/stvp-stm32.html)
+
+After that, Connect Your ST-Link
+
+Click this button and select the options below:
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/stvpFirstPart.jpg)
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/stvpSecondPart.png)
+
+Click the Read All button and change the tab to Data Memory
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/stvpThirdPart.jpg)
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/stvpFourthPart.jpg)
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/stvpFifthPart.jpg)
+
+Save it somewhere SAFE:
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/stvpSixthPart.png)
+
+Make sure it says this in the log:
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/stvpSeventhPart.jpg)
+
+## **Go to The Program Tab and Click File->Open and open [bms134_fulldump.bin](https://files.scooterhacking.org/firmware/max/BMS/bms134_fulldump.bin)**
+
+After Opening, Click "Program", Make sure You're in the Program Tab before clicking this button:
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/stvpEighthPart.jpg)
+
+Make sure it says this in the log after clicking "Program" :
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/stvpNinthPart.png)
+
+And there you go, the battery's flashed!
+
+
+
+
+
+
+
 
 
 
