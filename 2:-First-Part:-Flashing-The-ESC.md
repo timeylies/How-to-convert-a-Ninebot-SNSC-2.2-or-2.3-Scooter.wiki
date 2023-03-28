@@ -60,3 +60,17 @@ After that you'll have to use a knife to cut out this part of the esc
 Use a soldering iron to get thru the rubber and plastic
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/anotherWayForSTLinking.png)
+
+We're done with accessing the pins, now how to connect them?
+
+### Connecting the pins with ST-Link V2
+
+We'll use a ST-Link V2 for this one
+
+This is which pin goes to the st-link
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escPinout.jpg)
+
+To connect to them, we'll just use 3 male breadboard pins
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/insertingThePins.jpg)
