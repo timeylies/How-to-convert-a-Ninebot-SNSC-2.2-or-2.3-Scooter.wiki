@@ -82,4 +82,4 @@ And for power, you wouldn't need to solder anything, just:
 ## 4. Flashing the esc
 We're onto the fun part
 
-First You'll need the STM32 ST-Link Utility
+First You'll need to download the [STM32 ST-Link Utility](https://www.st.com/en/development-tools/stsw-link004.html) on your PC
