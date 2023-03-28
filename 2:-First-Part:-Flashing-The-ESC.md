@@ -78,3 +78,8 @@ To connect to them, we'll just use 3 male breadboard pins
 And for power, you wouldn't need to solder anything, just:
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/powerToESCFromSTLink.jpg)
+
+## 4. Flashing the esc
+We're onto the fun part
+
+First You'll need the STM32 ST-Link Utility
