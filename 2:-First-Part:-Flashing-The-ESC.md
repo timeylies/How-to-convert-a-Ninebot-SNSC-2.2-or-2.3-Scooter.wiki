@@ -103,3 +103,5 @@ Open the [esc126_fulldump](https://files.scooterhacking.org/firmware/max/DRV/esc
 After that, press CTRL+P or Target->Program & Verify and then click Start
 
 And that's it!
+
+Now to the [second part](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/wiki/3:-Second-Part:-Flashing-The-Battery)!
