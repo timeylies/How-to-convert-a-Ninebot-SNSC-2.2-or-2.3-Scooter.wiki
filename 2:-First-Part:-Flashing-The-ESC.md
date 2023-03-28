@@ -24,7 +24,7 @@ IMAGE HERE
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/3d%20Printed%20key.png)
 
-![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/3d%20printed%20key%20in%20use.png)
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/3d%20printed%20key%20shown%20in%20use.jpg)
 
 
 ## 2. Take out the esc
