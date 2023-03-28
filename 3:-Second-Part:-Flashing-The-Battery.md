@@ -20,5 +20,10 @@ After taking the top out, you should get this
 
 Take out the screws labeled in circles
 
+_Here comes the hard part_
+
+Pry out the battery fron the plastic case
+
+Be careful not to break any of the bms wires
 
 
