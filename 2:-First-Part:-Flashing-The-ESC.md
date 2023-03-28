@@ -41,3 +41,12 @@ And then disconnect any wires you see
 
 After taking it out, it should look like this
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/theESC.jpg)
+
+## 3. The Connections
+Now we're getting close to the fun part
+
+First off you have to take out the plastic cover out of the esc.
+
+After that you'll have to use a knife to cut out this part of the esc
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escConnections.jpg)
