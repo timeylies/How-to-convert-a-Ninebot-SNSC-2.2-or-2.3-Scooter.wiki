@@ -12,11 +12,11 @@ First, we have to open the latch
 
 For the key, You can DIY it or 3D print it
 
-*DIY It
+* DIY It
 Make yourself something like this from 3mm thick metal, the 50 mm bits can be longer if you want.
 IMAGE HERE
 
-*3D Print 
+* 3D Print 
 
 [Link 1](https://mega.nz/file/zEZzASia#9gi6lgCYiU_iqhefyeA7ioGSI_8gdbAGIams_4r0jb8)
 
@@ -26,6 +26,9 @@ IMAGE HERE
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/3d%20printed%20key%20shown%20in%20use.jpg)
 
+After that, you have to take this out
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/blackPlasticPart.jpg)
 
 ## 2. Take out the esc
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/How%20to%20Remove%20ESC%20Part%201.jpg)
