@@ -8,7 +8,7 @@ This is the battery we'll be focusing on:
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/theBattery.jpeg)
 
-You have to remove every t screw you see, and then you should get this
+You have to remove every screw you see, you push out of the metal case, and you should get this
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/theBatteryOutOfTheCase.jpg)
 
