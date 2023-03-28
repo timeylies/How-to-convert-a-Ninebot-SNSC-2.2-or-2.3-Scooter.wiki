@@ -89,3 +89,15 @@ Then download the [esc126_fulldump](https://files.scooterhacking.org/firmware/ma
 After thats done, run the utility and connect your ST-Link
 
 Press target->connect on the top menu
+
+If there's errors, try turn on readout protection in target->option bytes->enable readout protection
+
+If there's still errors, check your wiring again
+
+If there's no errors, great!
+
+Click on "Open File" or the button that looks like a floppy disk
+
+Open the [esc126_fulldump](https://files.scooterhacking.org/firmware/max/DRV/esc126_fulldump.bin) u downloaded
+
+After that, press CTRL+P and then click flash or program
