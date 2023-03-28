@@ -22,7 +22,9 @@ IMAGE HERE
 
 [Link 2](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/Ninebot_SNSC_2.3_Battery_Key.zip)
 
-![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/3dprintedkey.jpg)
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/3d%20Printed%20key.png)
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/3d%20printed%20key%20in%20use.png)
 
 
 ## 2. Take out the esc
