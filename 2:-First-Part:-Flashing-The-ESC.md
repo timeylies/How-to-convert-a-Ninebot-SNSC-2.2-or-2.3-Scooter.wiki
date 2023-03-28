@@ -16,8 +16,10 @@ For the key, You can DIY it or 3D print it
 Make yourself something like this from 3mm thick metal, the 50 mm bits can be longer if you want.
 IMAGE HERE
 
-*3D Print it
-MODEL LINK HERE
+*3D Print 
+
+[Link 1](https://mega.nz/file/zEZzASia#9gi6lgCYiU_iqhefyeA7ioGSI_8gdbAGIams_4r0jb8)
+[Link 2](https://github.com)
 
 IMAGE HERE
 
