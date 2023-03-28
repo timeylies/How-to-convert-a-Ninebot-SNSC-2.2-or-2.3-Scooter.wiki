@@ -2,7 +2,7 @@
 ### Taking it apart
 _This is the hardest step of this entire wiki_
 
-Since you may have already have taken out the battery from the first part, you should have the battery already
+Since you may have already taken out the battery from the first part, you should have the battery already
 
 This is the battery we'll be focusing on:
 
@@ -24,6 +24,20 @@ _Here comes the hard part_
 
 Pry out the battery from the plastic case
 
-Be careful not to break any of the bms wires
+Be careful not to break any of the BMS wires
+
+After taking the actual battery out, flip it up to the side where you see a lot of wires and if there is silicon, remove it
+
+You should have this:
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/theBmsOfTheBattery.jpg)
+
+After making sure you see the BMS, disconnect the BMS wires and connect the pins from the BMS to the ST-Link shown in the diagram:
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/connectionsToTheBMS.jpg)
+
+
+
+
 
 
