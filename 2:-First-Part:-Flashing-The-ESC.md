@@ -45,8 +45,18 @@ After taking it out, it should look like this
 ## 3. The Connections
 Now we're getting close to the fun part
 
+**There's 2 ways to get to the connections**
+
+* First Way:
+
 First off you have to take out the plastic cover out of the esc.
 
 After that you'll have to use a knife to cut out this part of the esc
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escConnections.jpg)
+
+* Second Way:
+
+Use a soldering iron to get thru the rubber and plastic
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/anotherWayForSTLinking.png)
