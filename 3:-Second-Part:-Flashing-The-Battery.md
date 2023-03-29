@@ -78,7 +78,7 @@ Make sure it says this in the log after clicking "Program" :
 
 And there you go, the battery's flashed!
 
-
+Now onto [Rewiring](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/wiki/4:-Third-Part:-Rewiring)
 
 
 
