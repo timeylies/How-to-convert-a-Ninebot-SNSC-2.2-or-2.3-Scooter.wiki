@@ -66,7 +66,7 @@ Make sure it says this in the log:
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/stvpSeventhPart.jpg)
 
-## **Go to The Program Tab and Click File->Open and open [bms134_fulldump.bin](https://files.scooterhacking.org/firmware/max/BMS/bms134_fulldump.bin)**
+## **Go to The Program Tab and Click File->Open and open [bms134_fulldump.hex](https://files.scooterhacking.org/firmware/max/BMS/bms134_fulldump.hex)**
 
 After Opening, Click "Program", Make sure You're in the Program Tab before clicking this button:
 
