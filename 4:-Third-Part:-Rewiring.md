@@ -6,13 +6,31 @@ Since the ESC outputs 36v out the dashboard power wire by default and 1 of the c
 
 First, grab ur ESC and Strip the dashboard wire coming from the ESC (it's a 7-pin Julet)
 
-IMAGE HERE (I didn't take a picture of rewiring for this part, so you may have to wait)
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart1.jpg)
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart2.jpg)
 
 After that follow this text diagram (couldn't make a diagram at this time):
 
 1. Cut and strip the Red wire(36v) from the ESC <--connect and solder--> Cut and strip the Blue wire(5v) from the dashboard
 
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart3.jpg)
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart4.jpg)
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart5.jpg)
+
 2. Cut and strip the Yellow wire(RX) from the ESC <--connect and solder--> Cut and strip the Purple Wire(BLE) from the dashboard
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart6.jpg)
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart7.jpg)
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart8.jpg)
+
+and tape it all together, making sure all of the cut, stripped and soldered wire has been taped up first
+
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart9.jpg)
 
 and that should be it for the ESC, now to the next part
 
