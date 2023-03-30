@@ -12,7 +12,7 @@ After that follow this text diagram (couldn't make a diagram at this time):
 
 1. Cut and strip the Red wire(36v) from the ESC <--connect and solder--> Cut and strip the Blue wire(5v) from the dashboard
 
-2. Cut and strip the Purple wire(BLE) from the ESC <--connect and solder--> Cut and strip the Yellow Wire(RX) from the dashboard
+2. Cut and strip the Yellow wire(RX) from the ESC <--connect and solder--> Cut and strip the Purple Wire(BLE) from the dashboard
 
 and that should be it for the ESC, now to the next part
 
