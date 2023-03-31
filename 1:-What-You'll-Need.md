@@ -9,8 +9,8 @@ Every other scooter:
 * A security torx set (you can find these anywhere)
 
 ### Julet Wires:
-* 5 Pin Juliet for esc connection: https://a.aliexpress.com/_mMNx9Wm
-* 4 Pin Juliet for dashboard: https://a.aliexpress.com/_msBM942
+* 5 Pin Male Juliet for esc connection: https://a.aliexpress.com/_mMNx9Wm
+* 4 Pin Female Juliet for the dashboard: https://a.aliexpress.com/_msBM942
 
 ### Programming things
 * Any ST-Link, I recommend the ST-Link V2: https://a.aliexpress.com/_mOMvo2w
