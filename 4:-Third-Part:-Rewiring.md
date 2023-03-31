@@ -48,7 +48,7 @@ Get the 5-pin julet and the 4-pin julet and follow this text diagram:
 
 and put any other wire to the side since they are not being used (make sure they don't touch)
 
-and that's it, onto the [last part](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/wiki/5:-Fourth-Part:-Adding-the-new-dashboard), Adding the new dashboard!
+and that's it, onto the [last part](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/wiki/5:-Fourth-and-Last-Part:-Adding-the-new-dashboard), Adding the new dashboard!
 
 
 
