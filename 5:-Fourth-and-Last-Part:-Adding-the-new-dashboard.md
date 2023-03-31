@@ -2,7 +2,7 @@ Now the next fun part, connecting the dashboard and putting the dashboard
 
 # Put everything back in
 
-Put everything you took out back in and screw, connect, and make sure everything back in
+Put everything you took out back in and screw, connect, and make sure everything is back in
 
 # Adding the dashboard
 
