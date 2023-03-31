@@ -10,7 +10,7 @@ First, grab ur ESC and Strip the dashboard wire coming from the ESC (it's a 7-pi
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart2.jpg)
 
-After that follow this text diagram (couldn't make a diagram at this time):
+After that follow these steps:
 
 1. Cut and strip the Red wire(36v) from the ESC <--connect and solder--> Cut and strip the Blue wire(5v) from the dashboard
 
