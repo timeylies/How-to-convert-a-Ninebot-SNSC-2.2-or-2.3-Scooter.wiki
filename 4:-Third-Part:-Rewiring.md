@@ -44,7 +44,7 @@ Get the 5-pin julet and the 4-pin julet and follow this text diagram:
 
 3. Cut and strip the Green Wire from the 4-pin <--connect and solder--> Cut and strip the Blue Wire from the 5-pin
 
-4 Cut and strip the Yellow Wire from the 4-pin <--connect and solder--> Cut and strip the Green Wire from the 5-pin
+4. Cut and strip the Yellow Wire from the 4-pin <--connect and solder--> Cut and strip the Green Wire from the 5-pin
 
 and put any other wire to the side since they are not being used (make sure they don't touch)
 
