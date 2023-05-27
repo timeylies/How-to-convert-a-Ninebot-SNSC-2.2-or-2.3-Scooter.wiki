@@ -96,7 +96,7 @@ If there's still errors, check your wiring again
 
 If there's no errors, great!
 
-Click on "Open File" or the button that looks like a floppy disk
+Click on "Open File" or the button that looks like a blue printer
 
 Open the [esc126_fulldump](https://files.scooterhacking.org/firmware/max/DRV/esc126_fulldump.bin) u downloaded
 
