@@ -41,13 +41,13 @@ and that should be it for the ESC, now to the next part
 
 Get the 5-pin julet and the 4-pin julet and follow this text diagram:
 
-1. Cut and strip the Red Wire from the 4-pin  <--connect and solder--> Cut and Strip the Red Wire from the 5-pin
+1. Strip the Red Wire from the 4-pin  <--connect and solder--> Strip the Red Wire from the 5-pin
 
-2. Cut and strip the Black Wire from the 4-pin <--connect and solder--> Cut and Strip the Black Wire from the 5-pin
+2. Strip the Black Wire from the 4-pin <--connect and solder--> Strip the Black Wire from the 5-pin
 
-3. Cut and strip the Green Wire from the 4-pin <--connect and solder--> Cut and strip the Blue Wire from the 5-pin
+3. Strip the Green Wire from the 4-pin <--connect and solder--> Strip the Blue Wire from the 5-pin
 
-4. Cut and strip the Yellow Wire from the 4-pin <--connect and solder--> Cut and strip the Green Wire from the 5-pin
+4. Strip the Yellow Wire from the 4-pin <--connect and solder--> Strip the Green Wire from the 5-pin
 
 and put any other wire to the side since they are not being used (make sure they don't touch)
 
