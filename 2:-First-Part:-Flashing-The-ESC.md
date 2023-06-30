@@ -1,6 +1,8 @@
-# Flashing the esc
+# Flashing the ESC
 
-First, we have to take out the esc
+First, we have to take out the ESC.
+
+To take out the esc we have to Take out the battery.
 
 ## 1. Take out the battery
 * First, we have to open the latch
