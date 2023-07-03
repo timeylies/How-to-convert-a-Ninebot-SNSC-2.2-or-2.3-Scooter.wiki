@@ -20,16 +20,15 @@ After that follow these steps:
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart5.jpg)
 
-2. Cut and strip the Purple wire(BLE) from the ESC <--connect and solder--> Cut and strip the Yellow Wire(RX) from the dashboard
+2. Cut and strip the Purple wire(BLE) from the Dashboard <--connect and solder--> Cut and strip the Yellow Wire(RX) from the ESC
 
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart6.jpg)
-**^^MAKE SURE IT'S FROM THE ESC^^**
-
-![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart7.jpg)
 **^^MAKE SURE IT'S FROM THE DASHBOARD^^**
 
+![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart7.jpg)
+**^^MAKE SURE IT'S FROM THE ESC^^**
+
 ![Image](https://github.com/Yadefaulty/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escRewiringPart8.jpg)
-**^^DID A MISTAKE HERE, PURPLE FROM THE ESC, NOT THE DASHBOARD^^**
 
 and tape it all together, making sure all of the cut, stripped and soldered wire has been taped up first
 
