@@ -17,7 +17,7 @@ Every other scooter:
 
 ### Dashboard Stuff
 * The dashboard itself: https://a.aliexpress.com/_mOCqCaa
-* The cover: https://www.ebay.com/itm/115691061736?mkcid=16&mkevt=1&mkrid=711-127632-2357-0&ssspo=94VKjbYpQsq&sssrc=2349624&ssuid=4zuqz7mwr3a&var=&widget_ver=artemis&media=COPY
+* The cover: https://www.ebay.com/itm/295092989510?mkcid=16&mkevt=1&mkrid=711-127632-2357-0&ssspo=GIhetQ78SSy&sssrc=4429486&ssuid=4zuqz7mwr3a&var=&widget_ver=artemis&media=COPY
 
 # You Might want
 
