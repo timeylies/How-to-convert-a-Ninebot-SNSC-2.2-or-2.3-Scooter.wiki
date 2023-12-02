@@ -6,11 +6,11 @@ To take out the esc we have to Take out the battery.
 
 ## 1. Take out the battery
 * First, we have to open the latch
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/Key1.jpg)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/Key1.jpg)
 
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/Key2.jpg)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/Key2.jpg)
 
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/Key3.jpg)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/Key3.jpg)
 
 ## For the key, You can DIY it or 3D print it:
 
@@ -18,7 +18,7 @@ To take out the esc we have to Take out the battery.
 
 Make yourself something like this from 3mm thick metal, the 50 mm bits can be longer if you want.
 
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/Key4.jpg)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/Key4.jpg)
 
 
 ### 3D Print
@@ -27,22 +27,22 @@ Just 3d print one of these links
 
 [Link 1](https://mega.nz/file/zEZzASia#9gi6lgCYiU_iqhefyeA7ioGSI_8gdbAGIams_4r0jb8)
 
-[Link 2](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/Ninebot_SNSC_2.3_Battery_Key.zip)
+[Link 2](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/Ninebot_SNSC_2.3_Battery_Key.zip)
 
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/3d%20Printed%20key.png)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/3d%20Printed%20key.png)
 
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/3d%20printed%20key%20shown%20in%20use.jpg)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/3d%20printed%20key%20shown%20in%20use.jpg)
 
 After that, you have to take this out
 
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/blackPlasticPart.jpg)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/blackPlasticPart.jpg)
 
 And then disconnect any wires you see
 ## 2. Take out the esc
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/How%20to%20Remove%20ESC%20Part%201.jpg)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/How%20to%20Remove%20ESC%20Part%201.jpg)
 
 After taking it out, it should look like this
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/theESC.jpg)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/theESC.jpg)
 
 ## 3. The Connections
 Now we're getting close to the fun part
@@ -55,13 +55,13 @@ First off you have to take out the plastic cover out of the esc.
 
 After that you'll have to use a knife to cut out this part of the esc
 
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escConnections.jpg)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/escConnections.jpg)
 
 * Second Way:
 
 Use a soldering iron to get thru the rubber and plastic
 
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/anotherWayForSTLinking.png)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/anotherWayForSTLinking.png)
 
 We're done with accessing the pins, now how to connect them?
 
@@ -71,11 +71,11 @@ We'll use a ST-Link V2 for this one
 
 This is which pin goes to the st-link
 
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/escPinout.jpg)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/escPinout.jpg)
 
 To connect to them, we'll just use 3 male breadboard pins
 
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/insertingThePins.png)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/insertingThePins.png)
 
 And for power, you wouldn't need to solder anything, just:
 
@@ -108,4 +108,4 @@ After that, press CTRL+P or Target->Program & Verify and then click Start
 
 And that's it!
 
-Now to the [second part](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/wiki/3:-Second-Part:-Flashing-The-Battery)!
+Now to the [second part](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/wiki/3:-Second-Part:-Flashing-The-Battery)!
