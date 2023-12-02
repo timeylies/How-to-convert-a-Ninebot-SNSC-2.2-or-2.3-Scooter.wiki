@@ -79,7 +79,7 @@ To connect to them, we'll just use 3 male breadboard pins
 
 And for power, you wouldn't need to solder anything, just:
 
-![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3/blob/main/images/powerToESCFromSTLink.jpg)
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/powerToESCFromSTLink.jpg)
 
 (this is not really necessary but if it doesn't work, try this)
 
