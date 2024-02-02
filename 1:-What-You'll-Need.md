@@ -21,7 +21,6 @@ Or just cut the 4 pin Julet cable from the Controller
 ### Dashboard Stuff
 * The dashboard itself: https://a.aliexpress.com/_mOCqCaa
 * The cover: https://www.aliexpress.us/item/3256806047653347.html
-(Comes with all the screws needed for the top)
 
 # You Might want
 
