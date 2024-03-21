@@ -78,6 +78,8 @@ Make sure it says this in the log after clicking "Program" :
 
 And there you go, the battery's flashed!
 
+Just put everything back in the same way it was taken out.
+
 Now onto [Rewiring](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/wiki/4:-Third-Part:-Rewiring)
 
 
