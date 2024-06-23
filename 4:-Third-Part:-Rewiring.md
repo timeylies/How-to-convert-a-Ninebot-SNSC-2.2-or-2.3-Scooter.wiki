@@ -1,3 +1,5 @@
+#EDIT: You shouldn't rely on this part of the guide since it's been years since i converted a scoot and im not sure how i rewired it, you should use this wiring diagram to help you, just know that the dash needs 5v, and it doesn't use the uart connections that the scoot comes with: 
+
 Now we have to rewire to make everything work
 
 # Rewiring the ESC
