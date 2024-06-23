@@ -16,7 +16,7 @@ Or just cut the 5 pin Julet cable from the Iot that comes with the scooter
 Or just cut the 4 pin Julet cable from the Controller
 
 ### Programming things
-* Any ST-Link, I recommend the ST-Link V2: https://a.aliexpress.com/_mOMvo2w
+* An ST-Link V2: https://a.aliexpress.com/_mOMvo2w
 
 ### Dashboard Stuff
 * The dashboard itself: https://a.aliexpress.com/_mOCqCaa
