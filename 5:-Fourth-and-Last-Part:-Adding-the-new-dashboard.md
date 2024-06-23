@@ -12,7 +12,7 @@ Screw it in with 3 small screws and Screw in the Dashboard Cover After that.
 
 ### That's it, it's converted!
 
-And that's it, now you have a converted rental to a personal scooter that's fun to ride 
+And that's it, now you have a converted rental to a personal scooter!
 
 just make sure you paint it and buy a Ninebot max charger to charge it
 
