@@ -84,6 +84,8 @@ And for power, you wouldn't need to solder anything, just:
 (this is not really necessary but if it doesn't work, try this)
 
 ## 4. Flashing the esc
+EDIT: First check if the serial number of your ESC, if it starts with AT, try using OpenOCD or [ReFlasher](https://www.scooterhacking.org/forum/viewtopic.php?t=676), thanks to [steven](https://github.com/stevenperich) for [the help](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/discussions/4#discussioncomment-10855151)
+
 We're onto the fun part
 
 First You'll need to download the [STM32 ST-Link Utility](https://www.st.com/en/development-tools/stsw-link004.html) on your PC
