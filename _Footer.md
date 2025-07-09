@@ -1,1 +1,1 @@
-_Made by timeylies, Not responsible for stolen or hacked vehicles_
+_Made by timeylies. This Guide is NOT a how-to for converting stolen scooters._
