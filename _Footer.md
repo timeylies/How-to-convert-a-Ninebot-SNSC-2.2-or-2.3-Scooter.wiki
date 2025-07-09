@@ -1,1 +1,1 @@
-_Made by timeylies_
+_Made by timeylies, Not responsible for stolen or hacked vehicles_
