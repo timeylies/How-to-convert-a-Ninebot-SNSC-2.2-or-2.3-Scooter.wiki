@@ -3,6 +3,10 @@
 ## EDIT: You shouldn't rely on this part of the guide since it's been years since i converted a scoot and im not sure how i rewired it, you should use this wiring diagram to help you, just know that the dash needs 5v, and it doesn't use the UART connections that the scoot comes with: 
 ![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/wiring-diagram.png)
 
+A better version of the wiring diagram above made by [Martin](https://github.com/GM3322):
+
+![Image](https://github.com/timeylies/How-to-convert-a-Ninebot-SNSC-2.2-or-2.3-Scooter/blob/main/images/better-wiring-diagram.PNG)
+
 Now we have to rewire to make everything work
 
 # Rewiring the ESC
